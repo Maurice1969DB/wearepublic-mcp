@@ -69,16 +69,13 @@ Add the following configuration to your Claude Desktop config file:
   "mcpServers": {
     "wearepublic": {
       "command": "/full/path/to/.venv/bin/python",
-      "args": ["/full/path/to/wearepublic_mcp.py"],
-      "env": {
-        "WEAREPUBLIC_API_KEY": "your-api-key"
-      }
+      "args": ["/full/path/to/wearepublic_mcp.py"]
     }
   }
 }
 ```
 
-#### With credentials (recommended)
+#### With auto-login (recommended for members)
 
 ```json
 {
@@ -87,7 +84,6 @@ Add the following configuration to your Claude Desktop config file:
       "command": "/full/path/to/.venv/bin/python",
       "args": ["/full/path/to/wearepublic_mcp.py"],
       "env": {
-        "WEAREPUBLIC_API_KEY": "your-api-key",
         "WEAREPUBLIC_EMAIL": "your@email.com",
         "WEAREPUBLIC_PASSWORD": "yourpassword"
       }
@@ -95,8 +91,6 @@ Add the following configuration to your Claude Desktop config file:
   }
 }
 ```
-
-> **Note:** The API key is required. Email/password are optional for auto-login.
 
 ### Step 4: Restart Claude Desktop
 

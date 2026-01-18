@@ -6,7 +6,6 @@
         "/full/path/to/wearepublic_mcp.py"
       ],
       "env": {
-        "WEAREPUBLIC_API_KEY": "your-api-key-here",
         "WEAREPUBLIC_EMAIL": "your@email.com",
         "WEAREPUBLIC_PASSWORD": "yourpassword"
       }
