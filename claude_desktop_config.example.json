@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "wearepublic": {
+      "command": "python3",
+      "args": [
+        "/absolute/pad/naar/wearepublic_mcp.py"
+      ]
+    }
+  }
+}
