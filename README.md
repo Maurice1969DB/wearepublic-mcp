@@ -62,20 +62,7 @@ Add the following configuration to your Claude Desktop config file:
 **MacOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
 **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
 
-#### Basic configuration (without auto-login)
-
-```json
-{
-  "mcpServers": {
-    "wearepublic": {
-      "command": "/full/path/to/.venv/bin/python",
-      "args": ["/full/path/to/wearepublic_mcp.py"]
-    }
-  }
-}
-```
-
-#### With auto-login (recommended for members)
+#### Basic configuration
 
 ```json
 {
@@ -84,6 +71,23 @@ Add the following configuration to your Claude Desktop config file:
       "command": "/full/path/to/.venv/bin/python",
       "args": ["/full/path/to/wearepublic_mcp.py"],
       "env": {
+        "WEAREPUBLIC_API_KEY": "your-api-key"
+      }
+    }
+  }
+}
+```
+
+#### With credentials (recommended)
+
+```json
+{
+  "mcpServers": {
+    "wearepublic": {
+      "command": "/full/path/to/.venv/bin/python",
+      "args": ["/full/path/to/wearepublic_mcp.py"],
+      "env": {
+        "WEAREPUBLIC_API_KEY": "your-api-key",
         "WEAREPUBLIC_EMAIL": "your@email.com",
         "WEAREPUBLIC_PASSWORD": "yourpassword"
       }
@@ -91,6 +95,8 @@ Add the following configuration to your Claude Desktop config file:
   }
 }
 ```
+
+> **Note:** The API key is required. Email/password are optional for auto-login.
 
 ### Step 4: Restart Claude Desktop
 

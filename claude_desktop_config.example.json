@@ -1,10 +1,15 @@
 {
   "mcpServers": {
     "wearepublic": {
-      "command": "python3",
+      "command": "/full/path/to/.venv/bin/python",
       "args": [
-        "/absolute/pad/naar/wearepublic_mcp.py"
-      ]
+        "/full/path/to/wearepublic_mcp.py"
+      ],
+      "env": {
+        "WEAREPUBLIC_API_KEY": "your-api-key-here",
+        "WEAREPUBLIC_EMAIL": "your@email.com",
+        "WEAREPUBLIC_PASSWORD": "yourpassword"
+      }
     }
   }
 }

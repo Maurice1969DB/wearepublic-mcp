@@ -48,7 +48,7 @@ print("✓ Server initialized", file=sys.stderr)
 # URLs en API configuratie
 BASE_URL = "https://www.wearepublic.nl"
 API_BASE_URL = "https://wapi.wearepublic.nl"
-API_KEY = "YDQ-Ep-Jy6gvLiKa4yUjC!ZUaCJCssu7sd@HQpBF!muTeU_P-HvigpL!-anTaV6y"
+API_KEY = os.environ.get("WEAREPUBLIC_API_KEY", "")
 
 # Session state (in-memory)
 class Session:
